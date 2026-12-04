@@ -1,0 +1,20 @@
+# Core numerics. Do NOT pin numpy: Colab moved to Python 3.13 and there is no cp313
+# wheel for numpy<2.0. Forcing one installs a numpy whose ABI does not match the
+# already-imported pandas, which fails later with
+#   "TypeError: Cannot convert numpy.ndarray to numpy.ndarray"
+numpy
+pandas
+pyarrow
+scipy
+matplotlib
+
+# Backbone
+torch
+evodiff
+
+# Antibody numbering (CDR boundaries). Needs an older setuptools to build; see README.
+# anarci
+
+# Not on PyPI - see "What you must supply" in the README:
+#   abdev      (this project's own package: backbone wrapper, scorers, lead loader)
+#   ssh2cli    (SSH2.0 independent developability scorer)

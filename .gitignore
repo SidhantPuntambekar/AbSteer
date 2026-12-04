@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Experiment artifacts - regenerate with the notebooks, do not commit
+results/*
+!results/.gitkeep
+!results/README.md
+
+# Large binaries - distributed separately (see README)
+*.pt
+*.parquet
+*.u8
+*.i16
+designs_*.json
+partial_*.json
+row_*.json
+per_design_*.csv

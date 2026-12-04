@@ -1,0 +1,1 @@
+{"val_genes": ["IGHV1-24", "IGHV1-69-2", "IGHV3-11", "IGHV3-13", "IGHV3-35", "IGHV4-34", "IGHV4-61", "IGLV7-46"], "test_genes": ["IGHV3-21", "IGHV3-30", "IGHV3-43", "IGHV3-43D", "IGHV3-53", "IGHV3-NL1", "IGKV1D-12", "IGLV2-14"], "level": "gene", "seed": 0, "min_genes": [8, 8]}
