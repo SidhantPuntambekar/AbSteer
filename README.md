@@ -1,6 +1,8 @@
-# How Hard Should You Steer?
+# AbSteer
 
 Guidance strength in developability-guided antibody design.
+Companion code for *How Hard Should You Steer?*, NeurIPS GEM Workshop 2026.
+
 
 We fine-tune a discrete flow matching (DFM) model over paired antibody VH/VL sequences, steer it
 during decoding with a frozen hydrophobic-interaction-chromatography (HIC) oracle, and sweep the
