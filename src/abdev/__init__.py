@@ -2,7 +2,7 @@
 
 A discrete flow matching (DFM) generative framework that samples antibody sequences
 from the natural distribution while biasing toward developability via posterior-tempered
-classifier guidance. See GOALS.md for the full project ground truth.
+classifier guidance. See the top-level README for the project overview.
 
 Package map:
     abdev.data       — GDPa1 + OAS loaders and CV splits

@@ -1,4 +1,4 @@
-"""L3 scorer — deep ensemble + uncertainty-aware (LCB) guidance (GOALS.md §6, stretch).
+"""L3 scorer — deep ensemble + uncertainty-aware (LCB) guidance.
 
 Train N=5 regressors (differing seed/feature subset); guide on the lower confidence bound
     s_LCB(x) = mu(x) - beta * sigma(x)                                      (Eq. 10)

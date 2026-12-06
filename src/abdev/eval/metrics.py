@@ -1,4 +1,4 @@
-"""Evaluation metrics for the HIC oracle (GOALS.md §8): Spearman, top-k recall, bootstrap CIs.
+"""Evaluation metrics for the HIC oracle: Spearman, top-k recall, bootstrap CIs.
 
 Scores are compared to true HIC by **rank** (Spearman), so a predictor on any scale works (e.g.
 SSH2.0's probability). Convention: a higher score means higher predicted HIC. The headline number

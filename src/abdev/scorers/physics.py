@@ -1,4 +1,4 @@
-"""L1 scorer — physics-informed sequence features (GOALS.md §6, ablation).
+"""L1 scorer — physics-informed sequence features.
 
 Two feature sets used as auxiliary inputs to the GDPa1 regressor:
   * PROPERMAB (iFeatureOmega): sequence-derived descriptors incl. SAP aggregation score.

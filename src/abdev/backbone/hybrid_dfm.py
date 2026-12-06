@@ -1,8 +1,8 @@
 """Hybrid reference-conditioned Discrete Flow Matching backbone for antibody lead optimization.
 
 This module is the importable, side-effect-free home for the generative model that was developed
-in `dfm_hybrid_antibody_lead_optimization.ipynb` (v2). It is referenced by GOALS.md sec.10 as
-`src/abdev/backbone/` ("EvoDiff adapter, germline-absorbing source, CTMC sampler").
+in `dfm_hybrid_antibody_lead_optimization.ipynb` (v2). It provides the EvoDiff adapter, the
+germline-absorbing source and the CTMC sampler.
 
 WHY A CLASS. The notebook used module-level globals (V, SEP_ID, MASK_ID, AA_IDS, AA2ID, ID2CH,
 NEVER_MASK, cfg, DEVICE) that the sampler and the guidance hook both read. Importing that as a

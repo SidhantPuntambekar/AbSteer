@@ -15,7 +15,8 @@ THE SIGN CONVENTION (read this before touching anything):
   If your teammate confirms hic_results.csv rho was computed on some already-negated scale, flip
   LOWER_IS_BETTER_RAW to False and the test will tell you immediately.
 
-EMBEDDING CONTRACT: must match scripts/embed_sequences.py EXACTLY or the fitted Ridge is invalid.
+EMBEDDING CONTRACT: must match oracle/scripts/embed_sequences.py EXACTLY, or the
+fitted Ridge is invalid.
   * ESM-2, per chain separately, LAST hidden state.
   * pool='cls' -> position-0 vector ; pool='mean' -> mask-aware mean excluding <cls>/<eos>/pad.
   * per-antibody feature = concat(H_emb, L_emb).
@@ -32,7 +33,7 @@ ESM2_650M = "facebook/esm2_t33_650M_UR50D"
 
 
 class _ESM2Embedder:
-    """Live ESM-2 embedder, byte-for-byte matching scripts/embed_sequences.py."""
+    """Live ESM-2 embedder, byte-for-byte matching oracle/scripts/embed_sequences.py."""
 
     def __init__(self, model_id=ESM2_650M, device=None, batch=16):
         import torch

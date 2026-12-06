@@ -5,7 +5,7 @@ developability assays + the benchmark's CV folds. This is our **training** set.
 
 We expose variable-domain VH/VL (the developability/CDR signal lives there, and it matches
 GDPa3/OAS) and the isotype-stratified fold. The fold is for **hyperparameter selection only** —
-the headline generalization claim is on the external GDPa3 held-out (GOALS.md §8).
+the headline generalization claim is on the external GDPa3 held-out set.
 """
 from __future__ import annotations
 

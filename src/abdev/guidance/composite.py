@@ -1,4 +1,4 @@
-"""Composite scorer — naturalness-developability tradeoff (GOALS.md §6 L4, proposal Eq. 9).
+"""Composite scorer — naturalness-developability tradeoff.
 
     s_composite(x_1) = s_dev(x_1) + alpha · log p_AbLang(x_1)                  (Eq. 9)
 

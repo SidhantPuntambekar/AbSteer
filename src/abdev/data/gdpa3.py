@@ -1,10 +1,10 @@
 """GDPa3 loader → normalized schema: columns [id, vh, vl, hic].
 
 GDPa3 is the Ginkgo benchmark's external **held-out test** set (80 abs), verified disjoint from
-GDPa1 and from SSH2.0's Jain131 training set — a clean external test for SSH2.0-derived models
-(GOALS.md §8, MEMORY.md).
+GDPa1 and from SSH2.0's Jain131 training set — a clean external test for SSH2.0-derived
+models, and held out from oracle training.
 
-We read the flattened CSV `data/GDPa3_20260106.csv` (produced by `scripts/convert_gdpa3_to_csv.py`
+We read the flattened CSV `data/GDPa3_20260106.csv` (produced by `oracle/scripts/convert_gdpa3_to_csv.py`
 from the raw multi-sheet xlsx). VH/VL are variable domains; the original light column
 (`lc_protein_sequence`, ~108 aa, no constant region) was renamed `vl_protein_sequence` during
 conversion. HIC = `hic_rt_avg` (replicate-averaged, provided). One antibody lacks HIC → 79 usable.

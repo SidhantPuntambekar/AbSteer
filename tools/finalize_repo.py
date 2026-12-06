@@ -21,19 +21,32 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # substring to match in the downloaded filename -> where it belongs
 WANTED = {
     "dfm_hybrid_antibody_lead_optimization": (
-        "notebooks/00_data_build_and_training.ipynb",
+        "generation/notebooks/00_data_build_and_training.ipynb",
         "stage 1 + 2: the run that produced evodiff_hybrid_v2_final.pt"),
     "10_train_hybrid_dfm": (
-        "notebooks/10_train_backbone.ipynb",
+        "generation/notebooks/10_train_backbone.ipynb",
         "stage 2: clean re-implementation of the same recipe"),
 }
 
 REQUIRED = [
-    "README.md", "requirements.txt",
+    "README.md", "requirements.txt", "LICENSE",
     "src/exp_samplers.py",
     "src/abdev/backbone/hybrid_dfm.py",
-    "notebooks/70_exp1_generation.ipynb",
-    "notebooks/71_exp2_validation.ipynb",
+    # generation half (stages 1-3)
+    "generation/README.md",
+    "generation/notebooks/70_exp1_generation.ipynb",
+    "generation/notebooks/71_exp2_validation.ipynb",
+    # oracle half (stage 4)
+    "oracle/README.md",
+    "oracle/requirements.txt",
+    "oracle/data/oas_bulk_download.sh",
+    "oracle/scripts/build_oas_subset.py",
+    "oracle/scripts/embed_sequences.py",
+    "oracle/scripts/pseudolabel_oas.py",
+    "oracle/scripts/run_hic_experiment.py",
+    "oracle/notebooks/01_ssh2_gdpa1_contamination.ipynb",
+    "oracle/notebooks/02_hic_oracle_experiment.ipynb",
+    "oracle/notebooks/lora_hic_oracle.ipynb",
 ]
 
 OPTIONAL = [
@@ -88,7 +101,7 @@ def audit() -> bool:
         if not (ROOT / rel).exists():
             print(f"  --     {rel} absent (optional: {why})")
 
-    for p in sorted((ROOT / "notebooks").glob("*.ipynb")):
+    for p in sorted(ROOT.glob("*/notebooks/*.ipynb")):
         try:
             nb = json.loads(p.read_text(encoding="utf-8"))
             assert nb.get("nbformat") == 4

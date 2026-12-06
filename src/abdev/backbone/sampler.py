@@ -1,4 +1,4 @@
-"""CTMC sampler for discrete flow matching (GOALS.md §5, proposal §3).
+"""CTMC sampler for discrete flow matching.
 
 Simulates the continuous-time Markov chain t: 0->1. At each step the denoiser predicts the
 clean-token distribution f_theta(x_1 | x_t, t); the marginal rate matrix R_hat_t (Eq. 6) is

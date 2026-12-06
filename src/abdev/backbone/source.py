@@ -1,4 +1,4 @@
-"""Source distribution p_0 for the discrete flow path (GOALS.md §4, proposal §3.4).
+"""Source distribution p_0 for the discrete flow path.
 
 Default = germline-absorbing: intermediate noisy states are valid antibody sequences at
 varying somatic-hypermutation levels, keeping the trajectory on the data manifold even under

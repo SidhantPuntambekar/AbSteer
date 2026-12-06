@@ -1,4 +1,4 @@
-"""L4 scorer — AbLang-2 pseudo-log-likelihood naturalness regularizer (GOALS.md §6).
+"""L4 scorer — AbLang-2 pseudo-log-likelihood naturalness regularizer.
 
 PLL = sum of per-token log-probs under masking; measures how natural a sequence looks
 relative to the immune repertoire. Used as the `alpha * log p_AbLang` term in the composite

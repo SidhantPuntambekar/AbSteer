@@ -4,7 +4,7 @@ Frozen embeddings in; a small MLP (body + head) is the only trainable part. The 
 pretraining lives in the body (learned sequence→hydrophobicity representation); the head is
 task-specific.
 
-WeakSup variants (MEMORY.md "Current experiment"):
+WeakSup variants:
   * bce_reinit (primary): pretrain body+head on OAS SSH2.0 `P_positive` with BCE (it's a
     probability → sigmoid head), then REINIT a fresh linear head and fine-tune on HIC (MSE).
   * mse_reinit  (loss ablation): pretrain with MSE (linear head), reinit head, fine-tune.
