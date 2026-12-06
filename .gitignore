@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .DS_Store
+.vscode/
 
 # Experiment artifacts - regenerate with the notebooks, do not commit
 results/*
