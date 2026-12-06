@@ -1,4 +1,4 @@
-"""Leakage-safe cross-validation for scorers on GDPa1 (GOALS.md §8).
+"""Leakage-safe cross-validation for scorers on GDPa1.
 
 At N=246, generalization estimates are fragile. Always use the provided 5-fold
 hierarchical-cluster, isotype-stratified splits (or leave-one-out / repeated 5-fold); never

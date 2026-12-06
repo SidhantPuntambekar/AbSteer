@@ -1,4 +1,4 @@
-"""EvoDiff backbone adapter (GOALS.md §4, Phase 1).
+"""EvoDiff backbone adapter.
 
 EvoDiff (Alamdari et al. 2023) is a public discrete diffusion model for protein sequences
 (OADM objective, UniRef50). We fine-tune it on OAS antibody sequences rather than retrain

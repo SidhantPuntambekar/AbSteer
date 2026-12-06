@@ -1,6 +1,6 @@
 """The Scorer contract: sequence-in, score-out.
 
-Every developability scorer (L0-L4 in GOALS.md §6) implements this interface so it is
+Every developability scorer implements this interface so it is
 drop-in compatible with posterior tempering (Eq. 8). Higher score = more developable.
 Black-box scorers are fine — posterior tempering requires no differentiability.
 """

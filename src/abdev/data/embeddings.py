@@ -1,11 +1,11 @@
-"""Load cached chain embeddings (Track B output) → per-antibody feature matrices.
+"""Load cached chain embeddings → per-antibody feature matrices.
 
 Shard schema (the agreed contract): columns [id, chain, pool, emb], emb a fixed-length vector.
   * ESM-2 backbones: chains {H, L} × pools {mean, cls}
   * AbLang2:         chains {H, L, P} × {mean}   (P = native paired representation)
 
 A per-antibody feature = concatenation of the requested chains for one pool, in a fixed order.
-Default chains are backbone-appropriate (see `scripts/embed_sequences.py` for how each was made):
+Default chains are backbone-appropriate (see `oracle/scripts/embed_sequences.py` for how each was made):
   * ESM-2 → **(H, L)**: H and L are genuine single-chain embeddings (ESM-2 is single-chain), so
     concatenating them is the principled representation.
   * AbLang2 → **(P,)**: P is AbLang2's native PAIRED seqcoding — true antibody context, its intended

@@ -1,4 +1,4 @@
-"""Developability scorers (GOALS.md §6). All implement abdev.scorers.base.Scorer.
+"""Developability scorers. All implement abdev.scorers.base.Scorer.
 
     L0  esm2        ESM-2 embeddings + shallow regressor on GDPa1   (baseline)
     L1  physics     TAP / PROPERMAB physics-informed features

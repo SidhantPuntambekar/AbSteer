@@ -1,1 +1,1 @@
-"""Evaluation: developability metrics and leakage-safe CV (ported from legacy/)."""
+"""Evaluation: developability metrics and leakage-safe cross-validation."""

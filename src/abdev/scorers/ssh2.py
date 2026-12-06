@@ -3,7 +3,7 @@
 `ssh2cli` is the in-repo pure-Python SSH2.0 (original pretrained 3-SVM weights; validated on
 Jain-131: sens 1.00 / spec 0.755 / acc 0.824). We use its **mean P(positive)** over the 3 SVMs —
 the monotonic hydrophobic-interaction risk score — both as the SSH2-direct floor and as the OAS
-soft pseudo-label for WeakSup. No retraining (GOALS.md §8, MEMORY.md "Current experiment").
+soft pseudo-label for WeakSup. No retraining.
 """
 from __future__ import annotations
 

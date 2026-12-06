@@ -1,4 +1,4 @@
-"""Posterior tempering -- the core guidance mechanism (GOALS.md sec.5, working-doc Eq. 8).
+"""Posterior tempering -- the core guidance mechanism.
 
     p_tilde(x_1 | x_t, t)  ~  f_theta(x_1 | x_t, t) * exp(lambda * s(x_1))          (Eq. 8)
 

@@ -1,6 +1,6 @@
 """OAS (Observed Antibody Space) access — Olsen et al., Protein Science 2022.
 
-Two uses (GOALS.md §6-7):
+Two uses:
   * backbone fine-tuning: unpaired heavy/light sequences (hundreds of millions available).
   * L2 SSH2.0 pseudo-labeling: a ~100k *paired* subset (compute-budget choice).
 
