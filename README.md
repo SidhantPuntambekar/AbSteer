@@ -27,7 +27,7 @@ Four stages produce the results in the paper.
 | 1. Data build | `generation/notebooks/00_data_build_and_training.ipynb` (stages A0–A2) | downloads paired OAS repertoires, aligns and numbers them, writes `oas_paired_hybrid.parquet`, a germline-gene-stratified split, and uint8 memmaps of mature/germline/region codes |
 | 2. Backbone training | the same notebook, and `generation/notebooks/10_train_backbone.ipynb` | fine-tunes EvoDiff `OA_DM_38M` under the hybrid germline-conditioned corruption → `evodiff_hybrid_v2_final.pt` |
 | 3. Guidance experiments | `generation/notebooks/70_exp1_generation.ipynb`, `71_exp2_validation.ipynb` | sweeps λ, generates and scores designs, validates against SSH2.0, emits the results table and figures |
-| 4. Oracle selection | `oracle/scripts/`, `oracle/notebooks/` | audits the SSH2.0–GDPa1 leakage that rules out internal CV, compares protein-language-model backbones, pooled representations and regression heads on the external GDPa3 set, adds OAS weak supervision and LoRA, and fixes the guidance oracle used in stage 3 |
+| 4. Oracle selection | `oracle/scripts/`, `oracle/notebooks/` | compares protein-language-model backbones, pooled representations and regression heads on the external GDPa3 set, adds OAS weak supervision and LoRA, and fixes the guidance oracle used in stage 3 |
 
 Stage 3 runs from the stage-2 checkpoint alone, so the guidance results reproduce without
 re-training. Stage 4 determines which oracle stage 3 uses but is otherwise independent of it.
